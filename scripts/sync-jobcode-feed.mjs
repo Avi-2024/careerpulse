@@ -27,6 +27,7 @@ function cleanText(s) {
     .replace(/<[^>]+>/g, ' ')
     .replace(/&#8211;|&#8212;/g, '–')
     .replace(/&#038;|&amp;/g, '&')
+    .replace(/&#124;/g, '|')
     .replace(/&#8217;/g, "'")
     .replace(/\s+/g, ' ')
     .trim();
