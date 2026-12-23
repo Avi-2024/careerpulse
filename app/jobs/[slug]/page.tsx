@@ -94,25 +94,34 @@ export default async function JobDetailPage({ params }: Props) {
           </tbody>
         </table>
 
-        <h2 id="role">About the {job.shortRole} Role</h2>
-        <p style={{ fontSize: 15, lineHeight: 1.68 }}>
-          {job.company} is inviting applications for the <strong>{job.shortRole}</strong> opening.
-          Candidates should review the official job description carefully to confirm degree,
-          graduation year, and technical stack requirements before submitting their resume.
+        <h2 id="role">About {job.company} &amp; the {job.shortRole} Role</h2>
+        <p style={{ fontSize: 15, lineHeight: 1.7 }}>
+          {job.aboutCompany || `${job.company} is hiring for the ${job.shortRole} role.`}
+        </p>
+        <p style={{ fontSize: 15, lineHeight: 1.7 }}>
+          {job.roleDetails || `Candidates should review the official job description carefully to confirm degree, graduation year, and technical stack requirements before submitting their resume.`}
         </p>
 
         <h2 id="eligibility">Eligibility &amp; Key Highlights</h2>
-        <ul style={{ lineHeight: 1.75, fontSize: 15 }}>
-          {job.highlights.map((h) => (
+        <ul style={{ lineHeight: 1.8, fontSize: 15 }}>
+          {(job.eligibilityDetails || job.highlights).map((h) => (
             <li key={h}>{h}</li>
           ))}
         </ul>
 
         <h2 id="apply">How to Apply</h2>
-        <p style={{ fontSize: 15, lineHeight: 1.68 }}>
-          Click the official application button below to open {job.company}&apos;s career portal,
-          verify the latest requirements, and submit your updated ATS-friendly resume.
-        </p>
+        <ol style={{ lineHeight: 1.8, fontSize: 15 }}>
+          {(job.applicationSteps || [
+            `Click the official Apply button below to open ${job.company}'s career portal.`,
+            'Review the full eligibility criteria and upload your updated ATS-friendly resume.',
+            'Submit your application and save the confirmation email for interview updates.',
+          ]).map((s) => (
+            <li key={s}>{s}</li>
+          ))}
+        </ol>
+        {job.finalWords && (
+          <p style={{ fontSize: 15, lineHeight: 1.7 }}>{job.finalWords}</p>
+        )}
 
         <div style={{ margin: '22px 0 28px' }}>
           <a

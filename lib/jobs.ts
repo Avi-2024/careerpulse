@@ -14,10 +14,17 @@ export interface JobListing {
   location: string;
   batch: string;
   salary: string;
+  experience?: string;
+  qualification?: string;
   postedAt: string;
   applyUrl: string;
   skills: string[];
   highlights: string[];
+  aboutCompany?: string;
+  roleDetails?: string;
+  eligibilityDetails?: string[];
+  applicationSteps?: string[];
+  finalWords?: string;
 }
 
 export const SITE_NAME = 'CareerPulse';

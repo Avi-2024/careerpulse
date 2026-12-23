@@ -1,133 +1,47 @@
 [
   {
-    "id": "gartner-deployed-data-scientist-recruitment",
-    "slug": "gartner-deployed-data-scientist-recruitment",
-    "company": "Gartner",
-    "color": "#0f172a",
-    "category": "freshers",
-    "categoryLabel": "Freshers",
-    "shortRole": "Deployed Data Scientist Recruitment",
-    "title": "Gartner Deployed Data Scientist Recruitment",
-    "excerpt": "Gartner has opened applications for Gartner Deployed Data Scientist Recruitment. Review eligibility, key technical skills, and apply directly through the official company career portal.",
-    "location": "India (Check Official Portal)",
-    "batch": "2025 / 2026 Graduates",
-    "salary": "As per Company Standards",
-    "postedAt": "2026-12-21",
-    "applyUrl": "https://www.google.com/search?q=Gartner%20careers%20Gartner%20Deployed%20Data%20Scientist%20Recruitment",
-    "skills": [
-      "Problem Solving",
-      "CS Fundamentals",
-      "Communication"
-    ],
-    "highlights": [
-      "Official freshers opening announced by Gartner.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
-  },
-  {
-    "id": "software-engineer-internship-at-ge-vernova",
-    "slug": "software-engineer-internship-at-ge-vernova",
-    "company": "Software",
-    "color": "#0f172a",
-    "category": "internships",
-    "categoryLabel": "Internships",
-    "shortRole": "Engineer Internship at GE Vernova",
-    "title": "Software Engineer Internship at GE Vernova",
-    "excerpt": "Software has opened applications for Software Engineer Internship at GE Vernova. Review eligibility, key technical skills, and apply directly through the official company career portal.",
-    "location": "India (Check Official Portal)",
-    "batch": "2025 / 2026 Graduates",
-    "salary": "As per Company Standards",
-    "postedAt": "2026-12-21",
-    "applyUrl": "https://www.google.com/search?q=Software%20careers%20Software%20Engineer%20Internship%20at%20GE%20Vernova",
-    "skills": [
-      "Problem Solving",
-      "CS Fundamentals",
-      "Communication"
-    ],
-    "highlights": [
-      "Official internships opening announced by Software.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
-  },
-  {
-    "id": "freshers-services-support-associate-at-deloitte-0-1-years-experience",
-    "slug": "freshers-services-support-associate-at-deloitte-0-1-years-experience",
-    "company": "Freshers",
-    "color": "#0f172a",
-    "category": "freshers",
-    "categoryLabel": "Freshers",
-    "shortRole": "Services Support Associate at Deloitte | 0",
-    "title": "Freshers Services Support Associate at Deloitte | 0–1 Years Experience",
-    "excerpt": "Freshers has opened applications for Freshers Services Support Associate at Deloitte | 0–1 Years Experience. Review eligibility, key technical skills, and apply directly through the official company career portal.",
-    "location": "India (Check Official Portal)",
-    "batch": "2025 / 2026 Graduates",
-    "salary": "As per Company Standards",
-    "postedAt": "2026-12-21",
-    "applyUrl": "https://www.google.com/search?q=Freshers%20careers%20Freshers%20Services%20Support%20Associate%20at%20Deloitte%20%7C%200%E2%80%931%20Years%20Experience",
-    "skills": [
-      "Problem Solving",
-      "CS Fundamentals",
-      "Communication"
-    ],
-    "highlights": [
-      "Official freshers opening announced by Freshers.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
-  },
-  {
-    "id": "yash-technologies-trainee-recruitment-net-core-job-for-freshers",
-    "slug": "yash-technologies-trainee-recruitment-net-core-job-for-freshers",
-    "company": "YASH",
-    "color": "#0f172a",
-    "category": "trainee",
-    "categoryLabel": "Trainee",
-    "shortRole": "Technologies Trainee Recruitment – .NET Co",
-    "title": "YASH Technologies Trainee Recruitment – .NET Core Job for Freshers",
-    "excerpt": "YASH has opened applications for YASH Technologies Trainee Recruitment – .NET Core Job for Freshers. Review eligibility, key technical skills, and apply directly through the official company career portal.",
-    "location": "India (Check Official Portal)",
-    "batch": "2025 / 2026 Graduates",
-    "salary": "As per Company Standards",
-    "postedAt": "2026-12-22",
-    "applyUrl": "https://www.google.com/search?q=YASH%20careers%20YASH%20Technologies%20Trainee%20Recruitment%20%E2%80%93%20.NET%20Core%20Job%20for%20Freshers",
-    "skills": [
-      "Problem Solving",
-      "CS Fundamentals",
-      "Communication"
-    ],
-    "highlights": [
-      "Official trainee opening announced by YASH.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
-  },
-  {
     "id": "visa-data-engineer-recruitment-2026-data-engineer-job",
     "slug": "visa-data-engineer-recruitment-2026-data-engineer-job",
     "company": "Visa",
     "color": "#0f172a",
     "category": "freshers",
     "categoryLabel": "Freshers",
-    "shortRole": "Data Engineer Recruitment 2026 – Data Engi",
+    "shortRole": "Data Engineer Recruitment 2026 –",
     "title": "Visa Data Engineer Recruitment 2026 – Data Engineer Job",
-    "excerpt": "Visa has opened applications for Visa Data Engineer Recruitment 2026 – Data Engineer Job. Review eligibility, key technical skills, and apply directly through the official company career portal.",
+    "excerpt": "Visa has announced the Visa Data Engineer Recruitment 2026 – Data Engineer Job hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Visa portal.",
     "location": "India (Check Official Portal)",
     "batch": "2025 / 2026 Graduates",
     "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
     "postedAt": "2026-12-22",
-    "applyUrl": "https://www.google.com/search?q=Visa%20careers%20Visa%20Data%20Engineer%20Recruitment%202026%20%E2%80%93%20Data%20Engineer%20Job",
+    "applyUrl": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W",
     "skills": [
       "Problem Solving",
       "CS Fundamentals",
-      "Communication"
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Visa is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Data Engineer Recruitment 2026 – position at Visa, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Visa Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
     ],
     "highlights": [
-      "Official freshers opening announced by Visa.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
+      "Official freshers hiring drive by Visa.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Data Engineer Recruitment 2026 – opening at Visa, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
   },
   {
     "id": "genpact-apprenticeship-program-12-months-training-opportunity-for-gradua",
@@ -136,24 +50,42 @@
     "color": "#0f172a",
     "category": "freshers",
     "categoryLabel": "Freshers",
-    "shortRole": "Apprenticeship Program | 12 Months Trainin",
+    "shortRole": "Apprenticeship Program",
     "title": "Genpact Apprenticeship Program | 12 Months Training Opportunity for Graduates",
-    "excerpt": "Genpact has opened applications for Genpact Apprenticeship Program | 12 Months Training Opportunity for Graduates. Review eligibility, key technical skills, and apply directly through the official company career portal.",
+    "excerpt": "Genpact has announced the Genpact Apprenticeship Program | 12 Months Training Opportunity for Graduates hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Genpact portal.",
     "location": "India (Check Official Portal)",
     "batch": "2025 / 2026 Graduates",
     "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
     "postedAt": "2026-12-22",
-    "applyUrl": "https://www.google.com/search?q=Genpact%20careers%20Genpact%20Apprenticeship%20Program%20%7C%2012%20Months%20Training%20Opportunity%20for%20Graduates",
+    "applyUrl": "https://www.genpact.com/careers/apprenticeship-program-india",
     "skills": [
       "Problem Solving",
       "CS Fundamentals",
-      "Communication"
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Genpact is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Apprenticeship Program position at Genpact, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Genpact Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
     ],
     "highlights": [
-      "Official freshers opening announced by Genpact.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
+      "Official freshers hiring drive by Genpact.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Apprenticeship Program opening at Genpact, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
   },
   {
     "id": "stryker-freshers-off-campus-drive-software-engineer-computer-vision-job",
@@ -162,24 +94,42 @@
     "color": "#0f172a",
     "category": "freshers",
     "categoryLabel": "Freshers",
-    "shortRole": "Freshers Off Campus Drive – Software Engin",
+    "shortRole": "Freshers Off Campus Drive –",
     "title": "Stryker Freshers Off Campus Drive – Software Engineer Computer Vision Job",
-    "excerpt": "Stryker has opened applications for Stryker Freshers Off Campus Drive – Software Engineer Computer Vision Job. Review eligibility, key technical skills, and apply directly through the official company career portal.",
+    "excerpt": "Stryker has announced the Stryker Freshers Off Campus Drive – Software Engineer Computer Vision Job hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Stryker portal.",
     "location": "India (Check Official Portal)",
     "batch": "2025 / 2026 Graduates",
     "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
     "postedAt": "2026-12-22",
-    "applyUrl": "https://www.google.com/search?q=Stryker%20careers%20Stryker%20Freshers%20Off%20Campus%20Drive%20%E2%80%93%20Software%20Engineer%20Computer%20Vision%20Job",
+    "applyUrl": "https://careers.stryker.com/software-engineer-computer-vision/job/6FE0591CFA3B7AF18587CC8F469E0FF8?source=LinkedIn&amp;utm_source=Job%2Bboard&amp;utm_medium=Linkedin",
     "skills": [
       "Problem Solving",
       "CS Fundamentals",
-      "Communication"
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Stryker is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Freshers Off Campus Drive – position at Stryker, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Stryker Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
     ],
     "highlights": [
-      "Official freshers opening announced by Stryker.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
+      "Official freshers hiring drive by Stryker.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Freshers Off Campus Drive – opening at Stryker, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
   },
   {
     "id": "cornerstone-associate-ai-engineer-recruitment",
@@ -190,22 +140,40 @@
     "categoryLabel": "Freshers",
     "shortRole": "Associate AI Engineer Recruitment",
     "title": "Cornerstone Associate AI Engineer Recruitment",
-    "excerpt": "Cornerstone has opened applications for Cornerstone Associate AI Engineer Recruitment. Review eligibility, key technical skills, and apply directly through the official company career portal.",
+    "excerpt": "Cornerstone has announced the Cornerstone Associate AI Engineer Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Cornerstone portal.",
     "location": "India (Check Official Portal)",
     "batch": "2025 / 2026 Graduates",
     "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
     "postedAt": "2026-12-22",
-    "applyUrl": "https://www.google.com/search?q=Cornerstone%20careers%20Cornerstone%20Associate%20AI%20Engineer%20Recruitment",
+    "applyUrl": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11998?c=cornerstone&amp;source=LinkedIn&amp;referralToken=3Ca_dG0QUECoxnkOLFcN_A",
     "skills": [
       "Problem Solving",
       "CS Fundamentals",
-      "Communication"
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Cornerstone is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Associate AI Engineer Recruitment position at Cornerstone, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Cornerstone Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
     ],
     "highlights": [
-      "Official freshers opening announced by Cornerstone.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
+      "Official freshers hiring drive by Cornerstone.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Associate AI Engineer Recruitment opening at Cornerstone, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
   },
   {
     "id": "abb-associate-technical-support-specialist-recruitment",
@@ -214,24 +182,42 @@
     "color": "#0f172a",
     "category": "freshers",
     "categoryLabel": "Freshers",
-    "shortRole": "Associate Technical Support Specialist Rec",
+    "shortRole": "Associate Technical Support",
     "title": "ABB Associate Technical Support Specialist Recruitment",
-    "excerpt": "ABB has opened applications for ABB Associate Technical Support Specialist Recruitment. Review eligibility, key technical skills, and apply directly through the official company career portal.",
+    "excerpt": "ABB has announced the ABB Associate Technical Support Specialist Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official ABB portal.",
     "location": "India (Check Official Portal)",
     "batch": "2025 / 2026 Graduates",
     "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
     "postedAt": "2026-12-23",
-    "applyUrl": "https://www.google.com/search?q=ABB%20careers%20ABB%20Associate%20Technical%20Support%20Specialist%20Recruitment",
+    "applyUrl": "https://careers.abb/global/en/job/ABB1GLOBALJR00055968EXTERNALENGLOBAL/Associate-Technical-Support-Specialist",
     "skills": [
       "Problem Solving",
       "CS Fundamentals",
-      "Communication"
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "ABB is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Associate Technical Support position at ABB, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on ABB Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
     ],
     "highlights": [
-      "Official freshers opening announced by ABB.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
+      "Official freshers hiring drive by ABB.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Associate Technical Support opening at ABB, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
   },
   {
     "id": "teleperformance-freshers-data-engineer-recruitment",
@@ -242,47 +228,39 @@
     "categoryLabel": "Freshers",
     "shortRole": "Freshers Data Engineer Recruitment",
     "title": "Teleperformance Freshers Data Engineer Recruitment",
-    "excerpt": "Teleperformance has opened applications for Teleperformance Freshers Data Engineer Recruitment. Review eligibility, key technical skills, and apply directly through the official company career portal.",
+    "excerpt": "Teleperformance has announced the Teleperformance Freshers Data Engineer Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Teleperformance portal.",
     "location": "India (Check Official Portal)",
     "batch": "2025 / 2026 Graduates",
     "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
     "postedAt": "2026-12-23",
-    "applyUrl": "https://www.google.com/search?q=Teleperformance%20careers%20Teleperformance%20Freshers%20Data%20Engineer%20Recruitment",
+    "applyUrl": "https://onetp.wd1.myworkdayjobs.com/Teleperformance/job/TPIN-GGN-DLF-10B/Data-Engineer-I_REQ-2026-68746",
     "skills": [
       "Problem Solving",
       "CS Fundamentals",
-      "Communication"
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Teleperformance is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Freshers Data Engineer Recruitment position at Teleperformance, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Teleperformance Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
     ],
     "highlights": [
-      "Official freshers opening announced by Teleperformance.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
-  },
-  {
-    "id": "genpact-apprenticeship-program-124-12-months-training-opportunity-for-gr",
-    "slug": "genpact-apprenticeship-program-124-12-months-training-opportunity-for-gr",
-    "company": "Genpact",
-    "color": "#0f172a",
-    "category": "freshers",
-    "categoryLabel": "Freshers",
-    "shortRole": "Apprenticeship Program",
-    "title": "Genpact Apprenticeship Program | 12 Months Training Opportunity for Graduates",
-    "excerpt": "Genpact has opened applications for Genpact Apprenticeship Program | 12 Months Training Opportunity for Graduates. Review eligibility, key technical skills, and apply directly through the official company career portal.",
-    "location": "India (Check Official Portal)",
-    "batch": "2025 / 2026 Graduates",
-    "salary": "As per Company Standards",
-    "postedAt": "2026-12-22",
-    "applyUrl": "https://www.google.com/search?q=Genpact%20careers%20Genpact%20Apprenticeship%20Program%20%26%23124%3B%2012%20Months%20Training%20Opportunity%20for%20Graduates",
-    "skills": [
-      "Problem Solving",
-      "CS Fundamentals",
-      "Communication"
+      "Official freshers hiring drive by Teleperformance.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
     ],
-    "highlights": [
-      "Official freshers opening announced by Genpact.",
-      "Verify branch, graduation year, and location details before submitting your application.",
-      "Prepare core fundamentals and an updated ATS-friendly resume."
-    ]
+    "finalWords": "If your profile aligns with the Freshers Data Engineer Recruitment opening at Teleperformance, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
   }
 ]
