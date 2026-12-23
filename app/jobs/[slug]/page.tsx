@@ -28,7 +28,7 @@ export default async function JobDetailPage({ params }: Props) {
 
   const related = getAllJobs()
     .filter((j) => j.slug !== job.slug)
-    .slice(0, 3);
+    .slice(0, 4);
 
   const schema = {
     '@context': 'https://schema.org',
@@ -37,17 +37,10 @@ export default async function JobDetailPage({ params }: Props) {
     description: `${job.excerpt} ${job.highlights.join(' ')}`,
     datePosted: job.postedAt,
     employmentType: job.category === 'internships' ? 'INTERN' : 'FULL_TIME',
-    hiringOrganization: {
-      '@type': 'Organization',
-      name: job.company,
-    },
+    hiringOrganization: { '@type': 'Organization', name: job.company },
     jobLocation: {
       '@type': 'Place',
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: job.location,
-        addressCountry: 'IN',
-      },
+      address: { '@type': 'PostalAddress', addressLocality: job.location, addressCountry: 'IN' },
     },
   };
 
@@ -62,54 +55,73 @@ export default async function JobDetailPage({ params }: Props) {
           {job.categoryLabel}
         </Link>
         <h1 style={{ fontSize: 30, lineHeight: 1.25, margin: '12px 0 8px' }}>{job.title}</h1>
-        <p style={{ color: 'var(--muted)', fontSize: 13.5, margin: '0 0 18px' }}>
-          Published by {SITE_NAME} Desk · {job.postedAt}
+        <p style={{ color: 'var(--muted)', fontSize: 13.5, margin: '0 0 18px', paddingBottom: 14, borderBottom: '1px solid var(--line)' }}>
+          By <strong>{SITE_NAME} Editorial Desk</strong> · Published on {job.postedAt}
         </p>
-        <p style={{ fontSize: 15.5, lineHeight: 1.65 }}>{job.excerpt}</p>
 
+        <p style={{ fontSize: 15.5, lineHeight: 1.68 }}>{job.excerpt}</p>
+
+        <nav
+          aria-label="Table of contents"
+          style={{
+            background: 'var(--subtle)',
+            border: '1px solid var(--line)',
+            borderRadius: 8,
+            padding: '14px 18px',
+            margin: '20px 0',
+          }}
+        >
+          <strong style={{ display: 'block', marginBottom: 8, fontSize: 14 }}>Quick Navigation</strong>
+          <ol style={{ margin: 0, paddingLeft: 18, lineHeight: 1.8, fontSize: 14 }}>
+            <li><a href="#overview" style={{ color: 'var(--brand)', fontWeight: 600 }}>{job.company} Recruitment Overview</a></li>
+            <li><a href="#role" style={{ color: 'var(--brand)', fontWeight: 600 }}>About the {job.shortRole} Role</a></li>
+            <li><a href="#eligibility" style={{ color: 'var(--brand)', fontWeight: 600 }}>Eligibility &amp; Key Highlights</a></li>
+            <li><a href="#apply" style={{ color: 'var(--brand)', fontWeight: 600 }}>How to Apply</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="overview">{job.company} Recruitment 2026 – Overview</h2>
         <table className="detail-table">
           <tbody>
-            <tr>
-              <th>Company</th>
-              <td>{job.company}</td>
-            </tr>
-            <tr>
-              <th>Role</th>
-              <td>{job.shortRole}</td>
-            </tr>
-            <tr>
-              <th>Eligibility / Batch</th>
-              <td>{job.batch}</td>
-            </tr>
-            <tr>
-              <th>Location</th>
-              <td>{job.location}</td>
-            </tr>
-            <tr>
-              <th>Estimated CTC / Stipend</th>
-              <td>{job.salary}</td>
-            </tr>
+            <tr><th>Company Name</th><td>{job.company}</td></tr>
+            <tr><th>Job Role</th><td>{job.shortRole}</td></tr>
+            <tr><th>Category</th><td>{job.categoryLabel}</td></tr>
+            <tr><th>Job Location</th><td>{job.location}</td></tr>
+            <tr><th>Eligibility / Batch</th><td>{job.batch}</td></tr>
+            <tr><th>Technical Skills</th><td>{job.skills.join(', ')}</td></tr>
+            <tr><th>Estimated Salary / Stipend</th><td>{job.salary}</td></tr>
+            <tr><th>Application Mode</th><td>Online (Official Career Portal)</td></tr>
           </tbody>
         </table>
 
-        <h2>Key Role Highlights</h2>
-        <ul style={{ lineHeight: 1.7 }}>
+        <h2 id="role">About the {job.shortRole} Role</h2>
+        <p style={{ fontSize: 15, lineHeight: 1.68 }}>
+          {job.company} is inviting applications for the <strong>{job.shortRole}</strong> opening.
+          Candidates should review the official job description carefully to confirm degree,
+          graduation year, and technical stack requirements before submitting their resume.
+        </p>
+
+        <h2 id="eligibility">Eligibility &amp; Key Highlights</h2>
+        <ul style={{ lineHeight: 1.75, fontSize: 15 }}>
           {job.highlights.map((h) => (
             <li key={h}>{h}</li>
           ))}
         </ul>
 
-        <h2>Recommended Skills</h2>
-        <p style={{ color: 'var(--muted)' }}>{job.skills.join(' · ')}</p>
+        <h2 id="apply">How to Apply</h2>
+        <p style={{ fontSize: 15, lineHeight: 1.68 }}>
+          Click the official application button below to open {job.company}&apos;s career portal,
+          verify the latest requirements, and submit your updated ATS-friendly resume.
+        </p>
 
-        <div style={{ margin: '26px 0' }}>
+        <div style={{ margin: '22px 0 28px' }}>
           <a
             href={job.applyUrl}
             target="_blank"
             rel="nofollow noopener noreferrer"
             style={{
               display: 'inline-block',
-              background: '#0f172a',
+              background: '#059669',
               color: '#fff',
               padding: '12px 24px',
               borderRadius: 6,
@@ -121,11 +133,25 @@ export default async function JobDetailPage({ params }: Props) {
           </a>
         </div>
 
-        <hr style={{ border: 'none', borderTop: '1px solid var(--line)', margin: '28px 0' }} />
+        <div
+          style={{
+            border: '1px solid var(--line)',
+            borderRadius: 8,
+            padding: 18,
+            background: 'var(--subtle)',
+            marginBottom: 28,
+          }}
+        >
+          <strong style={{ display: 'block', marginBottom: 4 }}>{SITE_NAME} Editorial Desk</strong>
+          <span style={{ fontSize: 13.5, color: 'var(--muted)' }}>
+            Curating verified off-campus drives, fresher engineering roles, and paid internships across India.
+          </span>
+        </div>
+
         <h2>More Off-Campus Drives</h2>
-        <ul>
+        <ul style={{ lineHeight: 1.8 }}>
           {related.map((r) => (
-            <li key={r.id} style={{ marginBottom: 8 }}>
+            <li key={r.id}>
               <Link href={`/jobs/${r.slug}/`} style={{ color: 'var(--brand)', fontWeight: 600 }}>
                 {r.title}
               </Link>
