@@ -20,6 +20,12 @@ jobs:
       - name: Sync new jobs with original rewrite
         run: node scripts/sync-jobcode-feed.mjs
 
+      - name: Broadcast to IndexNow & Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: node scripts/broadcast-jobs.mjs
+
       - name: Commit and push if updated
         run: |
           git config user.name "github-actions[bot]"
