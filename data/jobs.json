@@ -1,90 +1,28 @@
 [
   {
-    "id": "abb-associate-technical-support-2026",
-    "slug": "abb-associate-technical-support-specialist-2026",
-    "company": "ABB",
+    "id": "genpact-apprenticeship-program-124-12-months-training-opportunity-for-gr",
+    "slug": "genpact-apprenticeship-program-124-12-months-training-opportunity-for-gr",
+    "company": "Genpact",
     "color": "#0f172a",
     "category": "freshers",
     "categoryLabel": "Freshers",
-    "shortRole": "Associate Technical Support",
-    "title": "ABB Associate Technical Support Specialist Recruitment 2026",
-    "excerpt": "Electrical and Computer Science graduates looking to start their career with a global engineering leader can apply for ABB’s 2026 technical support drive.",
-    "location": "Bengaluru, India",
-    "batch": "2025 / 2026 Batch",
-    "salary": "₹6.5 – ₹8.5 LPA",
-    "postedAt": "2026-12-23",
-    "applyUrl": "https://careers.abb/",
-    "skills": ["Troubleshooting", "Networking", "Linux", "SQL", "Communication"],
-    "highlights": [
-      "B.E. / B.Tech in CS, IT, ECE, or Electrical Engineering.",
-      "Strong fundamentals in operating systems, networking, and customer issue triage.",
-      "Structured onboarding and global engineering mentorship."
-    ]
-  },
-  {
-    "id": "cornerstone-associate-ai-engineer-2026",
-    "slug": "cornerstone-associate-ai-engineer-2026",
-    "company": "Cornerstone",
-    "color": "#059669",
-    "category": "freshers",
-    "categoryLabel": "Freshers",
-    "shortRole": "Associate AI Engineer",
-    "title": "Cornerstone Associate AI Engineer Recruitment 2026",
-    "excerpt": "Interested in building production AI workflows and Python microservices? Cornerstone is hiring 2025/2026 graduates for its Associate AI Engineer role.",
-    "location": "Pune, India (Hybrid)",
-    "batch": "0–1 Years Experience",
-    "salary": "₹10 – ₹14 LPA",
+    "shortRole": "Apprenticeship Program &#124; 12 Months Tr",
+    "title": "Genpact Apprenticeship Program &#124; 12 Months Training Opportunity for Graduates",
+    "excerpt": "Genpact has opened applications for Genpact Apprenticeship Program &#124; 12 Months Training Opportunity for Graduates. Review eligibility, key technical skills, and apply directly through the official company career portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
     "postedAt": "2026-12-22",
-    "applyUrl": "https://www.cornerstoneondemand.com/company/careers/",
-    "skills": ["Python", "FastAPI", "LLMs", "RAG", "Docker"],
+    "applyUrl": "https://www.google.com/search?q=Genpact%20careers%20Genpact%20Apprenticeship%20Program%20%26%23124%3B%2012%20Months%20Training%20Opportunity%20for%20Graduates",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication"
+    ],
     "highlights": [
-      "Build and evaluate LLM-powered enterprise learning workflows.",
-      "Hands-on exposure to vector search, prompt evaluation, and cloud deployment.",
-      "Ideal for graduates with strong Python and ML project portfolios."
-    ]
-  },
-  {
-    "id": "stryker-software-intern-cv-2026",
-    "slug": "stryker-software-engineer-computer-vision-intern-2026",
-    "company": "Stryker",
-    "color": "#2563eb",
-    "category": "internships",
-    "categoryLabel": "Internships",
-    "shortRole": "Computer Vision Intern",
-    "title": "Stryker Freshers Off Campus Drive – Software Engineer Computer Vision",
-    "excerpt": "Recent graduates interested in AI, Machine Learning, and Computer Vision can apply for Stryker’s off-campus software engineering drive.",
-    "location": "Gurugram, India",
-    "batch": "2026 Graduating Batch",
-    "salary": "₹45,000 / month",
-    "postedAt": "2026-12-22",
-    "applyUrl": "https://careers.stryker.com/",
-    "skills": ["Python", "PyTorch", "OpenCV", "C++", "Deep Learning"],
-    "highlights": [
-      "Work on medical imaging pipelines and real-time computer vision models.",
-      "6-month internship with PPO conversion opportunity based on performance.",
-      "Mentorship from senior applied-research and med-tech engineers."
-    ]
-  },
-  {
-    "id": "razorpay-backend-remote-2026",
-    "slug": "razorpay-remote-backend-engineer-2026",
-    "company": "Razorpay",
-    "color": "#4f46e5",
-    "category": "remote",
-    "categoryLabel": "Remote",
-    "shortRole": "Backend Node.js / Go",
-    "title": "Razorpay Remote Backend Engineer (0–2 Years) Hiring 2026",
-    "excerpt": "Work on high-throughput payment APIs, webhook workers, and merchant developer tooling with Razorpay’s distributed engineering team.",
-    "location": "Remote (India)",
-    "batch": "0–2 Years Experience",
-    "salary": "₹18 – ₹24 LPA",
-    "postedAt": "2026-12-21",
-    "applyUrl": "https://razorpay.com/jobs/",
-    "skills": ["Node.js", "Go", "PostgreSQL", "Redis", "Distributed Systems"],
-    "highlights": [
-      "Design idempotent payment webhook pipelines and merchant SDKs.",
-      "Collaborate asynchronously with product and SRE teams across India.",
-      "Competitive base pay, ESOPs, and home-office setup allowance."
+      "Official freshers opening announced by Genpact.",
+      "Verify branch, graduation year, and location details before submitting your application.",
+      "Prepare core fundamentals and an updated ATS-friendly resume."
     ]
   }
 ]
