@@ -12,7 +12,7 @@ export function Sidebar() {
           <a className="social-btn bg-wa" href="#" rel="nofollow noopener">
             Join WhatsApp
           </a>
-          <a className="social-btn bg-tg" href="#" rel="nofollow noopener">
+          <a className="social-btn bg-tg" href="https://t.me/jobnexilo" target="_blank" rel="nofollow noopener noreferrer">
             Join Telegram
           </a>
           <a className="social-btn bg-ig" href="#" rel="nofollow noopener">
