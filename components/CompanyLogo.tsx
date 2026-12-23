@@ -52,17 +52,15 @@ export function CompanyLogo({ company, color }: { company: string; color: string
     <img
       src={`https://www.google.com/s2/favicons?domain=${domain}&sz=128`}
       alt={`${company} logo`}
-      width={30}
-      height={30}
+      width={52}
+      height={52}
       onError={() => setFailed(true)}
       style={{
-        width: 30,
-        height: 30,
-        borderRadius: 6,
-        background: '#fff',
-        padding: 3,
+        width: 52,
+        height: 52,
+        borderRadius: 8,
+        background: 'transparent',
         objectFit: 'contain',
-        border: `1px solid ${color}`,
       }}
     />
   );
