@@ -5,15 +5,16 @@ export function JobCard({ job }: { job: JobListing }) {
   return (
     <article className="job-card">
       <Link href={`/jobs/${job.slug}/`} className="thumb-box">
-        <div className="thumb-left">
-          <div className="co-logo" style={{ background: job.color }}>
-            {job.company.slice(0, 2).toUpperCase()}
-          </div>
-          <div className="co-name-small">{job.company}</div>
+        <div className="thumb-banner" style={{ background: job.color }}>
+          <span className="thumb-cat">{job.categoryLabel}</span>
+          <span className="thumb-co">{job.company}</span>
         </div>
-        <div className="thumb-right">
+        <div className="thumb-content">
           <div className="thumb-role">{job.shortRole}</div>
-          <span className="apply-pill">Apply Now</span>
+          <div className="thumb-bottom">
+            <span className="thumb-loc">{job.batch}</span>
+            <span className="apply-pill">Apply →</span>
+          </div>
         </div>
       </Link>
 
