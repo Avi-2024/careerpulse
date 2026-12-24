@@ -1,5 +1,225 @@
 [
   {
+    "id": "cisco-software-development-test-engineer-recruitment",
+    "slug": "cisco-software-development-test-engineer-recruitment",
+    "company": "Cisco",
+    "color": "#0f172a",
+    "category": "experienced",
+    "categoryLabel": "Experienced",
+    "shortRole": "Software Development Test Engineer",
+    "title": "Cisco Software Development Test Engineer Recruitment",
+    "excerpt": "Cisco has announced the Cisco Software Development Test Engineer Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Cisco portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-23",
+    "applyUrl": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2030154EXTERNALENGLOBAL/Software-Development-Test-Engineer",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Cisco is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Software Development Test Engineer position at Cisco, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Cisco Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official experienced hiring drive by Cisco.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Software Development Test Engineer opening at Cisco, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "johnson-controls-computer-science-internship-recruitment",
+    "slug": "johnson-controls-computer-science-internship-recruitment",
+    "company": "Johnson",
+    "color": "#0f172a",
+    "category": "freshers",
+    "categoryLabel": "Freshers",
+    "shortRole": "Controls Computer Science",
+    "title": "Johnson Controls Computer Science Internship Recruitment",
+    "excerpt": "Johnson has announced the Johnson Controls Computer Science Internship Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Johnson portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-23",
+    "applyUrl": "https://jobs.johnsoncontrols.com/job/WD30286889",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Johnson is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Controls Computer Science position at Johnson, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Johnson Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official freshers hiring drive by Johnson.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Controls Computer Science opening at Johnson, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "thermo-fisher-scientific-software-test-engineer-i-recruitment",
+    "slug": "thermo-fisher-scientific-software-test-engineer-i-recruitment",
+    "company": "Thermo",
+    "color": "#0f172a",
+    "category": "freshers",
+    "categoryLabel": "Freshers",
+    "shortRole": "Fisher Scientific Software Test",
+    "title": "Thermo Fisher Scientific Software Test Engineer I Recruitment",
+    "excerpt": "Thermo has announced the Thermo Fisher Scientific Software Test Engineer I Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Thermo portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-24",
+    "applyUrl": "https://jobs.thermofisher.com/global/en/job/R-01379612/Software-Test-Engineer-I",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Thermo is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Fisher Scientific Software Test position at Thermo, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Thermo Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official freshers hiring drive by Thermo.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Fisher Scientific Software Test opening at Thermo, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "paypal-cyber-security-internship-opportunity",
+    "slug": "paypal-cyber-security-internship-opportunity",
+    "company": "PayPal",
+    "color": "#0f172a",
+    "category": "internships",
+    "categoryLabel": "Internships",
+    "shortRole": "Cyber Security Internship",
+    "title": "PayPal Cyber Security Internship Opportunity",
+    "excerpt": "PayPal has announced the PayPal Cyber Security Internship Opportunity hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official PayPal portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-24",
+    "applyUrl": "https://paypal.eightfold.ai/careers/job/274924182109",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "PayPal is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Cyber Security Internship position at PayPal, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on PayPal Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official internships hiring drive by PayPal.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Cyber Security Internship opening at PayPal, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "harman-freshers-trainee-recruitment-apply-now",
+    "slug": "harman-freshers-trainee-recruitment-apply-now",
+    "company": "HARMAN",
+    "color": "#0f172a",
+    "category": "trainee",
+    "categoryLabel": "Trainee",
+    "shortRole": "Freshers Trainee Recruitment",
+    "title": "HARMAN Freshers Trainee Recruitment | Apply Now",
+    "excerpt": "HARMAN has announced the HARMAN Freshers Trainee Recruitment | Apply Now hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official HARMAN portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-24",
+    "applyUrl": "https://jobsearch.harman.com/en_US/careers/JobDetail/Students-Trainees/33596",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "HARMAN is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Freshers Trainee Recruitment position at HARMAN, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on HARMAN Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official trainee hiring drive by HARMAN.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Freshers Trainee Recruitment opening at HARMAN, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
     "id": "visa-data-engineer-recruitment-2026-data-engineer-job",
     "slug": "visa-data-engineer-recruitment-2026-data-engineer-job",
     "company": "Visa",
