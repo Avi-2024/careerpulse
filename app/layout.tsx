@@ -12,6 +12,21 @@ export const metadata: Metadata = {
   description:
     'Verified off-campus drives, fresher tech jobs, paid internships, and remote engineering roles across India.',
   robots: { index: true, follow: true },
+  openGraph: {
+    type: 'website',
+    siteName: SITE_NAME,
+    title: `${SITE_NAME} — Freshers, Off-Campus Drives, Internships & Tech Jobs`,
+    description:
+      'Verified off-campus drives, fresher tech jobs, paid internships, and remote engineering roles across India.',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: `${SITE_NAME} — 2026 Off-Campus Drives & Fresher Tech Jobs` }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: `${SITE_NAME} — Freshers, Off-Campus Drives, Internships & Tech Jobs`,
+    description:
+      'Verified off-campus drives, fresher tech jobs, paid internships, and remote engineering roles across India.',
+    images: ['/og-image.png'],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
