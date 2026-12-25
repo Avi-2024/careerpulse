@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Script from 'next/script';
 import { CATEGORIES, SITE_NAME, SITE_URL } from '@/lib/jobs';
 import './globals.css';
 
@@ -35,6 +36,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         )}
       </head>
       <body>
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-P3E0H91Z6M" strategy="afterInteractive" />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-P3E0H91Z6M');`}
+        </Script>
         <header className="site-header">
           <div className="wrap nav-inner">
             <Link href="/" className="brand">
