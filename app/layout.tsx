@@ -35,10 +35,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ5FS722" />
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-SGHY9DRXWN" />
         <script
           dangerouslySetInnerHTML={{
-            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());`,
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SGHY9DRXWN');`,
           }}
         />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
