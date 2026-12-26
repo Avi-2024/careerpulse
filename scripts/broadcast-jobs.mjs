@@ -56,7 +56,8 @@ async function main() {
   const tgChat = process.env.TELEGRAM_CHANNEL_ID?.trim();
   if (tgToken && tgChat && latest[0]) {
     const j = latest[0];
-    const text = `<b>${j.title}</b>\n\n🏢 ${j.company} · 📍 ${j.location}\n🎓 ${j.batch}\n\n👉 ${SITE_URL}/jobs/${j.slug}/\n#Freshers #TechJobs #OffCampus`;
+    const utmUrl = `${SITE_URL}/jobs/${j.slug}/?utm_source=telegram&utm_medium=channel&utm_campaign=job_alert`;
+    const text = `<b>${j.title}</b>\n\n🏢 ${j.company} · 📍 ${j.location}\n🎓 ${j.batch}\n\n👉 ${utmUrl}\n#Freshers #TechJobs #OffCampus`;
     const tgRes = await postJson(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
       chat_id: tgChat,
       text,
