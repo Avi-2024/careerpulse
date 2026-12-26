@@ -14,9 +14,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const job = getJobBySlug(slug);
   if (!job) return { title: 'Job Not Found' };
+  const rawDesc = job.excerpt || '';
+  const description = rawDesc.length > 155 ? rawDesc.slice(0, 152).replace(/\s+\S*$/, '') + '...' : rawDesc;
   return {
-    title: job.title,
-    description: job.excerpt,
+    title: job.title.length > 52 ? { absolute: job.title } : job.title,
+    description,
     alternates: { canonical: `${SITE_URL}/jobs/${job.slug}/` },
   };
 }
@@ -44,12 +46,26 @@ export default async function JobDetailPage({ params }: Props) {
     },
   };
 
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: job.categoryLabel, item: `${SITE_URL}/category/${job.category}/` },
+      { '@type': 'ListItem', position: 3, name: job.title, item: `${SITE_URL}/jobs/${job.slug}/` },
+    ],
+  };
+
   return (
     <div className="main-grid">
       <article>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c') }}
         />
         <Link href={`/category/${job.category}/`} className="cat-badge">
           {job.categoryLabel}
