@@ -1,5 +1,269 @@
 [
   {
+    "id": "wipro-freshers-service-desk-analyst-recruitment",
+    "slug": "wipro-freshers-service-desk-analyst-recruitment",
+    "company": "Wipro",
+    "color": "#0f172a",
+    "category": "freshers",
+    "categoryLabel": "Freshers",
+    "shortRole": "Freshers Service Desk Analyst",
+    "title": "Wipro Freshers Service Desk Analyst Recruitment",
+    "excerpt": "Wipro has announced the Wipro Freshers Service Desk Analyst Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Wipro portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-27",
+    "applyUrl": "https://careers.wipro.com/job/SERVICE-DESK-ANALYST-L1/229554-en_US/",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Wipro is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Freshers Service Desk Analyst position at Wipro, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Wipro Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official freshers hiring drive by Wipro.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Freshers Service Desk Analyst opening at Wipro, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "freshers-software-testing-engineer-recruitment",
+    "slug": "freshers-software-testing-engineer-recruitment",
+    "company": "Freshers",
+    "color": "#0f172a",
+    "category": "freshers",
+    "categoryLabel": "Freshers",
+    "shortRole": "Software Testing Engineer",
+    "title": "Freshers Software Testing Engineer Recruitment",
+    "excerpt": "Freshers has announced the Freshers Software Testing Engineer Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Freshers portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-27",
+    "applyUrl": "https://www.virtusa.com/careers/job-search/global/en/job/CREQ260022/Associate",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Freshers is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Software Testing Engineer position at Freshers, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Freshers Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official freshers hiring drive by Freshers.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Software Testing Engineer opening at Freshers, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "automation-engineer-internship-micron-hiring",
+    "slug": "automation-engineer-internship-micron-hiring",
+    "company": "Automation",
+    "color": "#0f172a",
+    "category": "internships",
+    "categoryLabel": "Internships",
+    "shortRole": "Engineer Internship – Micron Hiring",
+    "title": "Automation Engineer Internship – Micron Hiring",
+    "excerpt": "Automation has announced the Automation Engineer Internship – Micron Hiring hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Automation portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-28",
+    "applyUrl": "https://careers.micron.com/careers/job/44273994",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Automation is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Engineer Internship – Micron Hiring position at Automation, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Automation Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official internships hiring drive by Automation.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Engineer Internship – Micron Hiring opening at Automation, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "nokia-software-engineer-recruitment-2026-java-developer-job",
+    "slug": "nokia-software-engineer-recruitment-2026-java-developer-job",
+    "company": "Nokia",
+    "color": "#0f172a",
+    "category": "freshers",
+    "categoryLabel": "Freshers",
+    "shortRole": "Software Engineer Recruitment 2026",
+    "title": "Nokia Software Engineer Recruitment 2026 – Java Developer Job",
+    "excerpt": "Nokia has announced the Nokia Software Engineer Recruitment 2026 – Java Developer Job hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Nokia portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-28",
+    "applyUrl": "https://jobs.nokia.com/en/sites/CX_1/job/42764?keyword=Applied%20R%26D%20Engineer%20SW&amp;location=India&amp;locationId=300000000471745&amp;locationLevel=country&amp;mode=location",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Nokia is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Software Engineer Recruitment 2026 position at Nokia, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Nokia Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official freshers hiring drive by Nokia.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Software Engineer Recruitment 2026 opening at Nokia, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "salesforce-summer-internship-technical-support-intern-recruitment",
+    "slug": "salesforce-summer-internship-technical-support-intern-recruitment",
+    "company": "Salesforce",
+    "color": "#0f172a",
+    "category": "freshers",
+    "categoryLabel": "Freshers",
+    "shortRole": "Summer Internship",
+    "title": "Salesforce Summer Internship | Technical Support Intern Recruitment",
+    "excerpt": "Salesforce has announced the Salesforce Summer Internship | Technical Support Intern Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Salesforce portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-28",
+    "applyUrl": "https://www.salesforce.com/company/careers/jobs/JR369932/summer-2027-intern-technical-support/",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Salesforce is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Summer Internship position at Salesforce, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Salesforce Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official freshers hiring drive by Salesforce.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Summer Internship opening at Salesforce, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "paypal-machine-learning-internship-ai-ml-intern-recruitment",
+    "slug": "paypal-machine-learning-internship-ai-ml-intern-recruitment",
+    "company": "PayPal",
+    "color": "#0f172a",
+    "category": "freshers",
+    "categoryLabel": "Freshers",
+    "shortRole": "Machine Learning Internship",
+    "title": "PayPal Machine Learning Internship | AI/ML Intern Recruitment",
+    "excerpt": "PayPal has announced the PayPal Machine Learning Internship | AI/ML Intern Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official PayPal portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-28",
+    "applyUrl": "https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "PayPal is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Machine Learning Internship position at PayPal, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on PayPal Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official freshers hiring drive by PayPal.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Machine Learning Internship opening at PayPal, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
     "id": "tesco-graduates-freshers-hiring-associate-cec-operations",
     "slug": "tesco-graduates-freshers-hiring-associate-cec-operations",
     "company": "Tesco",
