@@ -14,9 +14,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const cat = CATEGORIES.find((c) => c.slug === slug);
   if (!cat) return { title: 'Category Not Found' };
+  const jobs = getJobsByCategory(slug);
   return {
     title: `${cat.label} Jobs & Off-Campus Drives (2026)`,
     description: `Browse verified ${cat.label.toLowerCase()} tech jobs, off-campus drives, and eligibility details on CareerPulse.`,
+    robots: jobs.length > 0 ? { index: true, follow: true } : { index: false, follow: true },
     alternates: { canonical: `${SITE_URL}/category/${cat.slug}/` },
   };
 }
