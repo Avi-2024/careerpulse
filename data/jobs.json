@@ -1,5 +1,181 @@
 [
   {
+    "id": "jpmorganchase-freshers-data-analyst-recruitment",
+    "slug": "jpmorganchase-freshers-data-analyst-recruitment",
+    "company": "JPMorganChase",
+    "color": "#0f172a",
+    "category": "freshers",
+    "categoryLabel": "Freshers",
+    "shortRole": "Freshers Data Analyst Recruitment",
+    "title": "JPMorganChase Freshers Data Analyst Recruitment",
+    "excerpt": "JPMorganChase has announced the JPMorganChase Freshers Data Analyst Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official JPMorganChase portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-28",
+    "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776626/",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "JPMorganChase is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Freshers Data Analyst Recruitment position at JPMorganChase, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on JPMorganChase Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official freshers hiring drive by JPMorganChase.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Freshers Data Analyst Recruitment opening at JPMorganChase, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "amazon-system-development-engineer-recruitment",
+    "slug": "amazon-system-development-engineer-recruitment",
+    "company": "Amazon",
+    "color": "#0f172a",
+    "category": "freshers",
+    "categoryLabel": "Freshers",
+    "shortRole": "System Development Engineer",
+    "title": "Amazon System Development Engineer Recruitment",
+    "excerpt": "Amazon has announced the Amazon System Development Engineer Recruitment hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Amazon portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-29",
+    "applyUrl": "https://atoz.amazon/en-us/jobs/job/10624106",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Amazon is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the System Development Engineer position at Amazon, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Amazon Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official freshers hiring drive by Amazon.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the System Development Engineer opening at Amazon, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "jll-tech-ai-automation-internship-apply-now",
+    "slug": "jll-tech-ai-automation-internship-apply-now",
+    "company": "JLL",
+    "color": "#0f172a",
+    "category": "internships",
+    "categoryLabel": "Internships",
+    "shortRole": "Tech AI Automation Internship",
+    "title": "JLL Tech AI Automation Internship | Apply Now",
+    "excerpt": "JLL has announced the JLL Tech AI Automation Internship | Apply Now hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official JLL portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-29",
+    "applyUrl": "https://jll.wd1.myworkdayjobs.com/en-GB/jllcareers/job/Intern---Tech---AI-Automation_REQ557251",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "JLL is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Tech AI Automation Internship position at JLL, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on JLL Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official internships hiring drive by JLL.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Tech AI Automation Internship opening at JLL, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
+    "id": "wipro-cyber-security-analyst-recruitment-apply-now",
+    "slug": "wipro-cyber-security-analyst-recruitment-apply-now",
+    "company": "Wipro",
+    "color": "#0f172a",
+    "category": "freshers",
+    "categoryLabel": "Freshers",
+    "shortRole": "Cyber Security Analyst Recruitment",
+    "title": "Wipro Cyber Security Analyst Recruitment | Apply Now",
+    "excerpt": "Wipro has announced the Wipro Cyber Security Analyst Recruitment | Apply Now hiring drive. Review role responsibilities, eligibility criteria, required skills, and apply directly via the official Wipro portal.",
+    "location": "India (Check Official Portal)",
+    "batch": "2025 / 2026 Graduates",
+    "salary": "As per Company Standards",
+    "experience": "0–2 Years / Freshers",
+    "qualification": "B.E. / B.Tech / MCA / Graduate",
+    "postedAt": "2026-12-29",
+    "applyUrl": "https://careers.wipro.com/job/CYBER-SECURITY-ANALYST-L1/230298-en_US/",
+    "skills": [
+      "Problem Solving",
+      "CS Fundamentals",
+      "Communication",
+      "Git & Agile"
+    ],
+    "aboutCompany": "Wipro is a technology-driven organization hiring engineering and technical talent across India. Candidates selected through this drive gain hands-on exposure to production systems, structured mentorship, and cross-functional product teams.",
+    "roleDetails": "In the Cyber Security Analyst Recruitment position at Wipro, selected candidates collaborate with engineering, QA, and operations teams to deliver reliable software and technical solutions. Strong fundamentals in data structures, debugging, and clean documentation are highly valued during technical interviews.",
+    "eligibilityDetails": [
+      "Recent graduates (2025 / 2026 batch) or early-career professionals with strong technical fundamentals.",
+      "Relevant degree in Computer Science, IT, Electronics, or equivalent technical stream.",
+      "Good analytical, debugging, and written/verbal communication skills.",
+      "Verify exact degree, percentage, and location criteria on the official career portal before submitting."
+    ],
+    "applicationSteps": [
+      "Click the official \"Apply on Wipro Portal\" button below.",
+      "Create or sign in to your candidate profile on the official recruitment portal.",
+      "Upload an updated, ATS-friendly 1-page resume highlighting relevant projects and internships.",
+      "Double-check your contact email, phone number, and graduation year before final submission."
+    ],
+    "highlights": [
+      "Official freshers hiring drive by Wipro.",
+      "Direct application link to the employer career portal (zero third-party fees).",
+      "Prepare core CS fundamentals and project walkthroughs ahead of online assessments."
+    ],
+    "finalWords": "If your profile aligns with the Cyber Security Analyst Recruitment opening at Wipro, submit your application early before the portal closes. Keep your resume concise, quantify your project impact, and review core fundamentals before the assessment."
+  },
+  {
     "id": "wipro-freshers-service-desk-analyst-recruitment",
     "slug": "wipro-freshers-service-desk-analyst-recruitment",
     "company": "Wipro",
