@@ -33,11 +33,26 @@ export default function AboutPage() {
           <strong>Structured Clarity:</strong> Each job summary highlights eligibility, batch year,
           location, and recommended skills so candidates can evaluate fit quickly.
         </li>
+        <li>
+          <strong>Freshness &amp; Quality Control:</strong> Expired drives are retired promptly so
+          candidates do not waste time on dead application links.
+        </li>
       </ul>
 
-      <h2>Get in Touch</h2>
+      <h2>Who {SITE_NAME} Serves</h2>
       <p>
-        Have a hiring drive to share or spotted an expired listing? Reach us via our{' '}
+        Whether you are a final-year engineering student preparing for off-campus placements, a
+        2025/2026 graduate looking for entry-level software, QA, data, or cloud roles, or a fresher
+        seeking paid remote internships, {SITE_NAME} organizes openings by role category and
+        highlights the exact technical stack employers test during interviews.
+      </p>
+
+      <h2>Trust &amp; Transparency</h2>
+      <p>
+        Read our <Link href="/editorial-policy/">Editorial Policy</Link>,{' '}
+        <Link href="/disclaimer/">Disclaimer</Link>,{' '}
+        <Link href="/privacy-policy/">Privacy Policy</Link>, and{' '}
+        <Link href="/terms-conditions/">Terms &amp; Conditions</Link>, or reach us anytime via our{' '}
         <Link href="/contact/">Contact page</Link>.
       </p>
     </article>

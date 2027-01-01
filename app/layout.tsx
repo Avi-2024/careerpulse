@@ -86,6 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/privacy-policy/">Privacy Policy</Link>
               <Link href="/terms-conditions/">Terms &amp; Conditions</Link>
               <Link href="/disclaimer/">Disclaimer</Link>
+              <Link href="/editorial-policy/">Editorial Policy</Link>
             </nav>
           </div>
         </footer>
